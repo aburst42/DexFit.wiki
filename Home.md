@@ -1,6 +1,6 @@
 # DexFit Info
 
-DexFit is a project that shows how to get blood glucose levels on a Fitbit (Ionic or Versa) watch face.
+DexFit shows how to get blood glucose levels on a Fitbit (Ionic or Versa) watch face.
 
 Notes:
 * You can use the instructions [here](https://github.com/aburst42/DexFit/wiki/DexFit-Setup-Instructions) to set up the watch face for your own watch.
