@@ -8,5 +8,5 @@
 6. On the phone, go to the FitBit app, tap on your watch, go to the developer menu, identify your watch face under "Sideloaded Apps", tap on "Settings", enter your Dexcom username and password. If you're concerned about the security of doing this, you can inspect the source code.
 7. You're done!
 
-## DexFit must not be used to make medical decisions.
+# DexFit must not be used to make medical decisions.
 By using DexFit, you agree to the [user agreement](https://github.com/aburst42/DexFit/wiki/DexFit-User-Agreement). the repository
